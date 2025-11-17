@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "chronos-forecasting": {
+      "command": "python",
+      "args": ["C:\\Users\\SachinGupta\\Downloads\\Chronus\\server.py"],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    }
+  }
+}

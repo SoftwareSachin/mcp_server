@@ -1,0 +1,13 @@
+{
+  "jsonrpc": "2.0",
+  "method": "call_tool",
+  "params": {
+    "name": "load_csv",
+    "arguments": {
+      "data_id": "sales",
+      "file_path": "data/sales.csv",
+      "date_column": "date"
+    }
+  },
+  "id": 1
+}

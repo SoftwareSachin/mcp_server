@@ -1,0 +1,58 @@
+{
+  "name": "chronos-mcp-server",
+  "version": "1.0.0",
+  "description": "A Model Context Protocol server for time series forecasting using Amazon Chronos models",
+  "main": "server.py",
+  "scripts": {
+    "start": "python server.py",
+    "test": "python test_file.py",
+    "client": "python mcp_client.py"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "time-series",
+    "forecasting",
+    "chronos",
+    "claude",
+    "ai"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/chronos-mcp-server"
+  },
+  "engines": {
+    "python": ">=3.8"
+  },
+  "mcp": {
+    "server": {
+      "name": "chronos-forecasting",
+      "description": "Time series forecasting with Chronos models",
+      "command": "python",
+      "args": ["server.py"],
+      "env": {
+        "PYTHONUNBUFFERED": "1"
+      }
+    },
+    "tools": [
+      {
+        "name": "load_csv",
+        "description": "Load CSV data for time series analysis"
+      },
+      {
+        "name": "list_columns",
+        "description": "Get information about dataset columns"
+      },
+      {
+        "name": "load_model",
+        "description": "Pre-load a forecasting model"
+      },
+      {
+        "name": "forecast",
+        "description": "Generate time series forecasts"
+      }
+    ]
+  }
+}
